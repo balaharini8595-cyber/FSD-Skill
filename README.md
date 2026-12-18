@@ -1,16 +1,19 @@
  FSD-Skill:
  readme content:
+ 
   Student Course Management and Learning Progress Tracking System
+
 
  1. Project Overview
 The Student Course Management and Learning Progress Tracking System is a web-based application designed to manage student course details and track their learning progress.
 It helps students and teachers organize courses, monitor performance, and improve the learning experience.
 
- 3. Problem Statement
+
+ 2. Problem Statement
 Managing student course details and tracking learning progress manually is time-consuming and difficult. Students may find it hard to monitor their course completion and learning performance.
 This project aims to provide a simple and organized system to manage courses and track student progress efficiently.
 
- 5. Objectives
+ 3. Objectives
  To manage student details.
  To organize course information.
  To track student learning progress.
